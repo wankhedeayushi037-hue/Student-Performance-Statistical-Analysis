@@ -1,187 +1,297 @@
-# Student Performance Statistical Analysis
+# Student Performance Analysis Using Python & Statistics
 
 ## Project Overview
 
-A comprehensive statistical analysis of student academic performance using Python, descriptive statistics, inferential statistics, hypothesis testing and statistical visualization.
+This project analyzes student academic performance using
+Exploratory Data Analysis (EDA), Descriptive Statistics,
+Inferential Statistics, Hypothesis Testing, and Data Visualization.
 
-This project examines academic, demographic and behavioral factors associated with student performance while evaluating statistical significance and practical effect sizes.
+The objective is to identify patterns and statistical associations
+between academic performance and factors such as study time,
+attendance, gender, internet access, family background,
+and student lifestyle.
 
 ## Project Objectives
 
-- Explore student academic performance and grade distributions.
-- Analyze central tendency, variability and statistical relationships.
-- Estimate population parameters using confidence intervals.
-- Evaluate statistical hypotheses using parametric and non-parametric tests.
-- Measure the magnitude of statistical differences and associations.
-- Generate evidence-based educational insights and recommendations.
-
-## Dataset Overview
-
-| Parameter | Details |
-|---|---:|
-| Student Records | 649 |
-| Original Variables | 24 |
-| Missing Values | 0 |
-| Duplicate Records | 0 |
-| Schools | 2 |
-| Average Final Grade | 11.906 |
-| Median Final Grade | 12.00 |
-| Standard Deviation | 3.23 |
-
-The dataset includes demographic information, academic grades, study time, attendance, internet access and other educational variables.
+- Understand student demographic and academic characteristics.
+- Perform data cleaning, preprocessing, and validation.
+- Analyze student performance across assessment periods.
+- Examine study habits, attendance, and lifestyle patterns.
+- Apply descriptive and inferential statistical techniques.
+- Perform parametric and non-parametric hypothesis testing.
+- Measure statistical significance and practical effect sizes.
+- Generate actionable insights for educational decision-making.
 
 ## Tools and Technologies
 
 - Python
 - Pandas
 - NumPy
-- SciPy
-- Statsmodels
 - Matplotlib
 - Seaborn
 - Plotly
+- SciPy
 - Jupyter Notebook
 
-## Project Modules
+## Dataset Description
 
-### Module 1: Descriptive Statistics
+The student performance datasets contain information related to:
 
-- Data understanding and quality assessment
-- Measures of central tendency
-- Measures of dispersion and variability
-- Frequency and relative frequency distributions
-- Cumulative frequency distributions
-- Contingency tables
-- Covariance and correlation
-- Statistical and illustrative probability distributions
-- Percentiles, quartiles and interquartile range
-- Central Limit Theorem
-- Skewness and kurtosis
-- Statistical visualizations and analytical insights
+- Student demographics
+- Family background
+- Parental education and occupation
+- Weekly study time
+- School attendance and absences
+- Internet access
+- Student lifestyle
+- Academic grades (G1, G2, and G3)
 
-### Module 2: Inferential Statistics and Hypothesis Testing
+### Dataset Information
 
-- 95% Confidence Interval
-- Shapiro-Wilk Normality Test
-- Q-Q Plot
-- One Sample T-Test
-- Welch's Independent Sample T-Test
-- Paired Sample T-Test
-- Levene's Test
-- One-Way ANOVA
-- Tukey HSD Post-Hoc Test
-- Chi-Square Test of Independence
-- Mann-Whitney U Test
-- Kruskal-Wallis Test
-- Pearson Correlation Significance
-- Spearman Rank Correlation
-- Effect Size Analysis
-
-## Hypothesis Testing Results
-
-| Statistical Test | P-value | Decision |
+| Dataset | Records | Purpose |
 |---|---:|---|
-| Shapiro-Wilk Test | 2.416e-17 | Reject H0 |
-| One Sample T-Test | 5.068e-44 | Reject H0 |
-| Independent T-Test | 0.001125 | Reject H0 |
-| Paired T-Test | 3.451e-12 | Reject H0 |
-| Levene's Test | 0.380358 | Fail to reject H0 |
-| One-Way ANOVA | 5.706e-10 | Reject H0 |
-| Chi-Square Test | 0.006713 | Reject H0 |
-| Mann-Whitney U Test | 0.000632 | Reject H0 |
-| Kruskal-Wallis Test | 6.842e-11 | Reject H0 |
-| Pearson Correlation | 0.019896 | Reject H0 |
-| Spearman Correlation | 0.00004992 | Reject H0 |
+| STUDENT.csv | 649 | Descriptive and Inferential Statistics |
+| STUDENT_EDA.csv | 649 | Exploratory Data Analysis |
+| Cleaned EDA Dataset | 648 | EDA after missing value removal |
 
-Individual tests were evaluated at a significance level of 0.05. No overall multiple-testing correction was applied.
+One record containing a missing study-time value was removed
+during exploratory data analysis. Therefore, EDA and statistical
+analysis results may differ slightly.
 
-## Effect Size Analysis
+## Project Structure
 
-| Measure | Value | Interpretation |
+```text
+Student-Performance-Analysis/
+├── 00_Exploratory_Data_Analysis.ipynb
+├── 01_Descriptive_Statistics.ipynb
+├── 02_Inferential_Statistics.ipynb
+├── STUDENT.csv
+├── STUDENT_EDA.csv
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+## 1. Exploratory Data Analysis
+
+The EDA module focuses on understanding student characteristics,
+identifying academic performance patterns, and evaluating
+relationships between different student attributes.
+
+### Analysis Performed
+
+- Dataset understanding and data quality assessment
+- Missing value and duplicate analysis
+- Student demographic analysis
+- Family background analysis
+- Student lifestyle analysis
+- Academic performance analysis
+- Study time and attendance analysis
+- Performance categorization
+- Pass and failure rate analysis
+- Key performance indicator analysis
+
+### Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Students After Cleaning | 648 |
+| Average Final Grade | 11.90 |
+| Median Final Grade | 12.00 |
+| Passed Students | 548 |
+| Failed Students | 100 |
+| Pass Rate | 84.57% |
+| Failure Rate | 15.43% |
+
+### Key EDA Findings
+
+- Students studying 5–10 hours per week recorded the
+  highest average final grade of 13.21.
+- Students studying less than 2 hours per week recorded
+  the lowest average final grade of 10.84.
+- Absences showed a very weak negative correlation
+  of -0.0903 with final grades.
+- Average academic grades increased across the three
+  assessment periods.
+
+## 2. Descriptive Statistics
+
+Descriptive statistics were used to summarize numerical
+variables and understand the distribution of academic performance.
+
+### Statistical Techniques
+
+- Mean, Median, and Mode
+- Minimum and Maximum
+- Range
+- Variance
+- Standard Deviation
+- Quartiles
+- Interquartile Range (IQR)
+- Skewness
+- Kurtosis
+- Outlier Analysis
+- Correlation Analysis
+- Frequency Distribution
+
+### Key Findings
+
+- The average final grade was approximately 11.91.
+- The median final grade was 12.00.
+- The first quartile (Q1) was 10.00.
+- The third quartile (Q3) was 14.00.
+- The interquartile range was 4.00.
+
+## 3. Inferential Statistics and Hypothesis Testing
+
+Inferential statistical techniques were applied to evaluate
+statistical relationships and differences between student groups.
+
+### Statistical Tests Performed
+
+| Statistical Test | Purpose |
+|---|---|
+| Shapiro-Wilk Test | Normality assessment |
+| One-Sample T-Test | Comparison with a benchmark mean |
+| Independent T-Test | Comparison between independent groups |
+| Paired T-Test | Comparison between assessment periods |
+| Levene's Test | Equality of variances |
+| One-Way ANOVA | Comparison across study-time groups |
+| Chi-Square Test | Association between categorical variables |
+| Mann-Whitney U Test | Non-parametric comparison of two groups |
+| Kruskal-Wallis Test | Non-parametric comparison of multiple groups |
+| Pearson Correlation | Linear relationship assessment |
+| Spearman Correlation | Rank-based relationship assessment |
+
+### Confidence Interval Analysis
+
+| Metric | Result |
+|---|---:|
+| Sample Mean | 11.906 |
+| Standard Error | 0.1268 |
+| 95% Confidence Interval | 11.657–12.155 |
+
+### Major Statistical Findings
+
+- Final grades showed a statistically significant departure
+  from normality.
+- The average final grade was significantly higher than
+  the benchmark grade of 10.
+- Academic performance differed significantly between
+  male and female students.
+- Final assessment grades were significantly different
+  from first-period assessment grades.
+- Significant differences were observed across
+  weekly study-time groups.
+- Internet access and performance categories showed
+  a statistically significant association.
+- Absences demonstrated a weak negative relationship
+  with final academic grades.
+
+Statistical significance was evaluated at the 0.05
+significance level. Reported p-values are unadjusted for
+multiple comparisons.
+
+## 4. Effect Size Analysis
+
+Effect size measures were calculated to evaluate the
+practical magnitude of observed statistical relationships.
+
+| Effect Size Measure | Value | Interpretation |
 |---|---:|---|
 | Cohen's d | 0.2643 | Small Effect |
 | Eta Squared | 0.0688 | Medium Effect |
 | Cramer's V | 0.1242 | Small Association |
 
-Effect size interpretations are based on conventional guidelines and provide additional context beyond statistical significance.
+Effect size analysis complements hypothesis testing by
+demonstrating that statistical significance does not
+necessarily imply a large practical effect.
 
-## Key Statistical Findings
+## Data Visualizations
 
-- The average final grade is 11.906, with a 95% confidence interval of 11.657 to 12.155.
-- Approximately 64.41% of students belong to the medium academic performance category.
-- Previous assessment grades show strong positive correlations with final grades.
-- Female students record higher average final grades, although the standardized difference is small.
-- Average academic performance increased by 0.5069 marks from the first to the final assessment.
-- Study-time groups account for approximately 6.88% of observed final grade variation.
-- Tukey HSD identifies four statistically significant pairwise study-time group comparisons, subject to test assumptions.
-- Internet access has a statistically significant but small association with academic performance categories.
-- Absences show weak negative correlations with final academic grades.
+The project includes visualizations such as:
 
-## Statistical Visualizations
-
+- Bar Charts
 - Histograms
 - Box Plots
-- Bar Charts
-- Line Charts
 - Scatter Plots
-- Regression Plots
+- Line Charts
+- Correlation Heatmaps
 - Q-Q Plots
 - Confidence Interval Plots
-- Stacked Bar Charts
-- Correlation Visualizations
-- Probability Distribution Charts
+- Regression Plots
 
 ## Recommendations
 
+- Provide additional academic support to low-performing students.
 - Encourage consistent and structured study habits.
-- Monitor student progress across academic assessments.
-- Evaluate opportunities to improve access to educational resources.
-- Monitor attendance alongside other academic indicators.
-- Consider both statistical significance and effect sizes when interpreting results.
-
-## Repository Structure
-
-    Student-Performance-Statistical-Analysis/
-    ├── 01_Descriptive_Statistics.ipynb
-    ├── 02_Inferential_Statistics.ipynb
-    ├── STUDENT.csv
-    ├── requirements.txt
-    ├── README.md
-    └── .gitignore
-
-## How to Run the Project
-
-1. Clone or download the repository.
-2. Install the required Python libraries:
-
-       pip install -r requirements.txt
-
-3. Launch Jupyter Notebook:
-
-       jupyter notebook
-
-4. Open and execute the descriptive statistics notebook.
-5. Open and execute the inferential statistics notebook.
+- Monitor student attendance and academic progress regularly.
+- Identify students at academic risk using early assessment results.
+- Provide personalized guidance based on student performance.
+- Consider multiple factors when evaluating academic outcomes.
 
 ## Project Limitations
 
-- The dataset contains observations from two schools.
-- Observational analysis does not establish causation.
-- Some statistical assumptions are not fully satisfied.
-- Independence of observations cannot be fully established.
-- Multiple tests were conducted without an overall multiple-testing correction.
-- Findings may not be generalizable to all student populations.
+- Findings are limited to the available student datasets.
+- One incomplete record was removed during EDA.
+- The findings may not represent the wider student population.
+- Some statistical tests depend on distributional
+  and independence assumptions.
+- Multiple hypothesis tests increase the possibility
+  of false-positive findings.
+- Correlation and statistical association do not establish
+  a causal relationship.
+
+## How to Run the Project
+
+1. Clone or download this repository.
+2. Install the required Python libraries.
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Launch Jupyter Notebook.
+
+```bash
+jupyter notebook
+```
+
+4. Execute the notebooks in the following order:
+
+   - 00_Exploratory_Data_Analysis.ipynb
+   - 01_Descriptive_Statistics.ipynb
+   - 02_Inferential_Statistics.ipynb
+
+5. Keep the CSV datasets in the same directory as the notebooks.
 
 ## Conclusion
 
-This project demonstrates practical expertise in descriptive statistics, inferential statistics, hypothesis testing, statistical visualization and analytical interpretation.
+This project demonstrates a comprehensive data analytics
+workflow combining exploratory data analysis, descriptive
+statistics, inferential statistics, hypothesis testing,
+effect size analysis, and data visualization.
 
-The findings highlight the importance of evaluating both statistical significance and practical magnitude when supporting evidence-based educational decisions.
+The analysis provides insights into student academic
+performance and highlights how statistical techniques can
+support evidence-based educational decision-making.
+
+## Skills Demonstrated
+
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis
+- Statistical Analysis
+- Hypothesis Testing
+- Data Visualization
+- Statistical Interpretation
+- Analytical Thinking
+- Insight Generation
+- Technical Documentation
 
 ## Author
 
 **Ayushi Shyam Wankhede**
 
-MCA - Artificial Intelligence & Machine Learning
+Data Analyst | MCA (Artificial Intelligence & Machine Learning)
 
-Data Analytics | Python | Statistics | Hypothesis Testing | Data Visualization
+[GitHub Profile](https://github.com/wankhedeayushi037-hue)
